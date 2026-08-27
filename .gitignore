@@ -1,0 +1,22 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# LARGE DATASET FILES — download manually (see README)
+genome-scores.csv
+genome-tags.csv
+tags.csv
+links.csv
+*.csv
+
+# MovieLens dataset directories
+MovieLens/
+ml-latest/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
